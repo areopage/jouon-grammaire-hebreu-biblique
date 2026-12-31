@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Merci de citer l'édition imprimée et ce texte numérique. / Please cite the printed edition and this digital text."
+type: dataset
+title: "P. Joüon, Grammaire de l'hébreu biblique (2e éd., 1947) : texte numérique"
+version: 2.0.0
+date-released: 2026-12-31
+license: CC-BY-SA-4.0
+authors:
+  - name: "Contributeurs de Wikisource"
+    website: "https://fr.wikisource.org/wiki/Grammaire_de_l%E2%80%99h%C3%A9breu_biblique"
+  - name: "Bible Parser"
+    website: "https://www.bibleparser.net/"
+references:
+  - type: book
+    title: "Grammaire de l'hébreu biblique"
+    edition: "2e éd. anastatique corrigée"
+    year: 1947
+    publisher:
+      name: "Institut biblique pontifical"
+      city: Rome
+    authors:
+      - family-names: Joüon
+        given-names: Paul

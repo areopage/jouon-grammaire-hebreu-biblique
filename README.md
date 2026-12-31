@@ -1,51 +1,48 @@
-# Joüon Hebrew Grammar
+# Joüon, *Grammaire de l'hébreu biblique* (2ᵉ éd., 1947)
 
-This repository provides tools and structured data for Paul Joüon's **Grammaire de l'hébreu biblique (1923)**, extracted from Wikisource.
+**Français** · [English](README.en.md)
 
-## 📖 Description
+Texte numérique de l'ouvrage du P. Paul Joüon, *Grammaire de l'hébreu biblique*, deuxième édition anastatique corrigée, Rome, Institut biblique pontifical, 1947 (première édition : 1923). La transcription vient de [Wikisource](https://fr.wikisource.org/wiki/Grammaire_de_l%E2%80%99h%C3%A9breu_biblique).
 
-The objective of this project is to offer a clean, digital, and structured version of Joüon's renowned Hebrew grammar. The data is provided in two main formats:
-- `data/jouon_grammaire.html`: The complete work merged into a single HTML file.
-- `data/jouon_grammaire.tsv`: A version structured by paragraphs, ready for database import.
+### [Lire la grammaire](SOMMAIRE.md)
 
-This dataset is also integrated into [**Bible Parser**](https://www.bibleparser.net), a comprehensive software suite for biblical analysis and research.
+On peut la lire ici, paragraphe par paragraphe, ou télécharger [`jouon.html`](jouon.html), l'ouvrage entier en une seule page, à ouvrir dans un navigateur.
 
-## 🛠️ Processing Pipeline
+## L'ouvrage
 
-The project uses three main Python scripts to transform raw content from Wikisource into usable data:
+Paul Joüon (1871-1940), jésuite, enseigna à la Faculté orientale de l'Université Saint-Joseph de Beyrouth, puis à l'Institut biblique pontifical de Rome. Sa grammaire traite de l'écriture et de la phonétique, de la morphologie et de la syntaxe.
 
-1.  **`scripts/extract.py`**: Fetches the entire book from Wikisource via the MediaWiki API and generates the full HTML file.
-2.  **`scripts/html_to_tsv.py`**: Splits the HTML file into sections based on `<h2>` headers and converts the content into TSV (Tab-Separated Values) format.
-3.  **`scripts/clean_data.py`**: Applies rigorous HTML cleaning (using a whitelist of allowed tags like `<b>`, `<i>`, `<span>` for Hebrew) to ensure data integrity.
+## Contenu
 
-## 🚀 Installation and Usage
+| | |
+|---|---|
+| Texte | avant-propos, abréviations et tous les paragraphes, du § 1 au § 177 (l'ouvrage n'a pas de § 106 à 110) |
+| Paradigmes | les 20 paradigmes, en tableaux |
+| Notes | 1 209 notes |
+| Index | hébreu, matières, mots français et textes bibliques |
+| Pages | numéros de l'édition imprimée : [p. 52] |
+| Renvois | les renvois d'un paragraphe à l'autre et ceux des index sont des liens |
 
-### Prerequisites
-- Python 3.x
-- `lxml` library
+Les données sont dans le dossier `data/`, en tableaux TSV (texte UTF-8, colonnes séparées par des tabulations). Leur contenu est décrit dans [FORMAT.md](docs/FORMAT.md).
 
-```bash
-pip install -r requirements.txt
-```
+## Ce qui a été fait
 
-### Running the pipeline
-1. **Extraction**:
-   ```bash
-   python scripts/extract.py
-   ```
-2. **Structuring**:
-   ```bash
-   python scripts/html_to_tsv.py
-   ```
-3. **Final Cleaning**:
-   ```bash
-   python scripts/clean_data.py
-   ```
+Le texte est celui de Wikisource, dans l'état de décembre 2025. Il a été débarrassé de la mise en page du site, découpé en paragraphes et mis en tableaux. Aucun mot n'a été changé.
 
-## ⚖️ License and Credits
+- **Relecture.** Sur Wikisource, le corps de l'ouvrage et les paradigmes ont été relus au moins une fois. Les index ne l'ont pas encore été.
+- **Coquilles.** Les relecteurs de Wikisource ont corrigé 183 coquilles de l'imprimé. La liste est dans [`corrections.tsv`](data/corrections.tsv), avec le texte imprimé.
+- **Notes.** Elles sont renumérotées dans chaque paragraphe, alors que l'imprimé les numérote page par page.
 
-The textual content originates from [Wikisource](https://fr.wikisource.org/wiki/Grammaire_de_l%E2%80%99h%C3%A9breu_biblique) (Public Domain). The scripts in this repository are provided as-is to facilitate Hebrew language research and study.
+Avant de citer un passage, vérifiez-le sur l'édition imprimée.
 
----
+## Signaler une erreur
 
-*Note: A French version of this README is available at [README_FR.md](README_FR.md).*
+Ouvrez l'onglet **Issues**, puis **New issue** : indiquez le paragraphe, le mot et la correction. Vous pouvez aussi corriger directement la page sur Wikisource.
+
+## Droits et citation
+
+L'ouvrage est dans le domaine public (l'auteur est mort en 1940). La transcription des contributeurs de Wikisource est sous licence [Creative Commons Attribution - Partage dans les mêmes conditions 4.0](LICENSE) (CC BY-SA 4.0), et cette version aussi : vous pouvez la réutiliser en citant la source et en gardant la même licence.
+
+> P. Joüon, *Grammaire de l'hébreu biblique*, 2ᵉ éd. anastatique corrigée, Rome, Institut biblique pontifical, 1947. Texte numérique : Wikisource et Bible Parser, 2026.
+
+L'ouvrage se consulte aussi dans le logiciel [Bible Parser](https://www.bibleparser.net/).

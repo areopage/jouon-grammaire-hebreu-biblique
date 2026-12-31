@@ -1,0 +1,225 @@
+id	title	first_page	last_page
+000-avant-propos	Avant-propos.	vii	xi
+000-abreviations	Abréviations et Signes conventionnels.	xii	xii
+001	§ 1. Définition de la grammaire hébraïque.	xii	1
+002	§ 2. Place de l’hébreu parmi les langues sémitiques.	2	4
+003	§ 3. Histoire de l’hébreu biblique.	4	6
+004	§ 4. Histoire de la grammaire hébraïque.	6	9
+004-tableau-des-alphabets	Tableau comparatif des alphabets	10	10
+005	§ 5. Les consonnes : graphie et prononciation. [b alphabet ; d lettres finales ; e lettres dilatables ; f valeur numérique ; g abréviations ; h division des consonnes ; i vélaires ou emphatiques ; j gutturales ; k le ח ; l le ע ; m sifflantes ; n linguales : ר ; o les begadkefat]	10	17
+006	§ 6. Les voyelles : graphie et prononciation. [b échelle des voyelles (timbres) ; e quantité des voyelles ; i rapport avec les voyelles primitives ; j la voyelle ◌ָ ; l remarques pratiques sur le ◌ָ]	18	27
+007	§ 7. Des consonnes (matres lectionis) indiquant le timbre ou la quantité des voyelles.	27	30
+008	§ 8. Du shewa. [b quiescent ; c mobile ; d moyen]	30	33
+009	§ 9. Des shewa colorés ou ḥaṭef.	34	35
+010	§ 10. Du dagesh.	35	36
+011	§ 11. Du mappiq.	36	36
+012	§ 12. Du rafé.	36	36
+013	§ 13. Du maqqef.	36	37
+014	§ 14. Du meteg.	38	39
+015	§ 15. Des accents. [a ton ; b mileʿel et mileraʿ ; d systèmes d’accents ; f espèces d’accents ; g accents ordinaires ; h accents poétiques ; m paseq]	39	46
+016	§ 16. Du texte massorétique et de la massore. [b divisions du texte ; d termes de la massore ; e qeré-ketīb ; f qeré perpétuel ; g lectiones mixtae]	46	50
+017	§ 17. Changements dans les consonnes. [a alef prosthétique ; b métathèse ; c chute de consonne ; d aphérèse ; e syncope ; f apocope ; g assimilation]	50	52
+018	§ 18. Redoublement des consonnes. [a redoublement ou allongement ; b redoubl. virtuel ; d redoubl. spontané ; h redoubl. euphonique : i deḥīq ; j meraḥīq ; k dagesh dirimens ; l omission du daghesh fort]	52	58
+019	§ 19. Spiration des consonnes begadkefat.	58	59
+020	§ 20. Les consonnes gutturales (et ר) et le redoublement.	59	61
+021	§ 21. Influence des consonnes gutturales sur les voyelles. [b supplantation ; c pataḥ furtif ; d assimilation partielle ; f ḥaṭef pour shewa]	61	63
+022	§ 22. Du ḥaṭef auxiliaire après gutturale.	63	64
+023	§ 23. La consonne ר comparée aux gutturales.	64	64
+024	§ 24. De la gutturale א.	65	66
+025	§ 25. De la gutturale ה.	66	66
+026	§ 26. Des consonnes vocaliques ו, י.	67	68
+027	§ 27. De la syllabe.	68	69
+028	§ 28. Des voyelles par rapport aux diverses espèces de syllabes. [e quantité réelle]	69	71
+029	§ 29. Changements de voyelles. [b voy. longues ; c voy. moyennes ; e voyelle ◌ַ > ◌ֶ ; f voy. ◌ֶ devant gutturale suivie de qameṣ ; g voyelle ◌ַ > ◌ִ ; h dissimilation]	72	75
+030	§ 30. Chutes de voyelles.	75	77
+031	§ 31. Du ton : place et déplacement. [c nesīgah]	77	79
+032	§ 32. De la pause.	79	81
+033	§ 33. De l’hiatus.	81	81
+034	§ 34. Généralités. [a racine ; d parties du discours]	82	83
+035	§ 35. Article.	83	86
+036	§ 36. Pronom démonstratif.	86	87
+037	§ 37. Pronom interrogatif.	87	89
+038	§ 38. Pronom relatif.	89	90
+039	§ 39. Pronom personnel.	90	92
+040	§ 40. Généralités et divisions. [a conjugaisons ; b temps et modes ; c classes de verbes]	92	94
+041	§ 41. Conjugaison qal. [a verbes d’action ; b verbes statifs]	95	98
+042	§ 42. Flexion du parfait qal.	98	101
+043	§ 43. Parfait inverti וְקָֽטַלְתִּ֫י.	101	102
+044	§ 44. Flexion du futur qal.	102	104
+045	§ 45. Cohortatif אֶקְטְלָה.	104	105
+046	§ 46. Jussif יַקְטֵל.	105	105
+047	§ 47. Futur inverti וַיִּקְטֹל.	105	107
+048	§ 48. Impératif.	107	109
+049	§ 49. Infinitif.	109	112
+050	§ 50. Participe et adjectif verbal.	112	113
+051	§ 51. Conjugaison nifal.	113	115
+052	§ 52. Conjugaison piel.	115	118
+053	§ 53. Conjugaison hitpael.	118	120
+054	§ 54. Conjugaison hifil.	120	124
+055	§ 55. Les conjugaisons passives.	124	124
+056	§ 56. Conjugaison pual.	124	125
+057	§ 57. Conjugaison hofal.	125	125
+058	§ 58. Le passif du qal.	125	127
+059	§ 59. Conjugaisons rares.	127	128
+060	§ 60. Verbes quadrilittères.	128	128
+061	§ 61. Le verbe avec suffixes.	128	131
+062	§ 62. Parfait avec suffixes.	131	133
+063	§ 63. Futur avec suffixes.	133	133
+064	§ 64. Impératif avec suffixes.	133	134
+065	§ 65. Infinitif avec suffixes.	134	134
+066	§ 66. Participe avec suffixes.	135	135
+067	§ 67. Verbes gutturaux.	135	135
+068	§ 68. Verbes à 1re gutturale.	135	137
+069	§ 69. Verbes à 2e gutturale.	137	138
+070	§ 70. Verbes à 3e gutturale.	138	140
+071	§ 71. Verbes faibles.	140	140
+072	§ 72. Verbes פ״ן.	141	143
+073	§ 73. Verbes פ״א.	143	145
+074	§ 74. Verbes פ״י en général.	145	145
+075	§ 75. Verbes פ״י primitivement פ״ו (= פ״יו).	146	151
+076	§ 76. Verbes פ״י primitifs (פ״יי).	151	152
+077	§ 77. Verbes פ״יצ.	153	153
+078	§ 78. Verbes ל״א.	154	157
+079	§ 79. Verbes ל״ה.	157	164
+080	§ 80. Verbes ע״ו.	165	173
+081	§ 81. Verbes ע״י.	174	176
+082	§ 82. Verbes ע״ע.	176	184
+083	§ 83. Comparaison des diverses classes de verbes.	184	185
+084	§ 84. Parenté des verbes faibles entre eux.	185	185
+085	§ 85. Verbes défectifs.	185	186
+086	§ 86. Généralités.	186	187
+087	§ 87. Formation nominale.	187	188
+088	§ 88. Formes nominales.	188	189
+088A	M. A.Formes avec une seule consonne.	189	189
+088B	M. B.Formes avec deux consonnes.	189	191
+088C	M. C.Formes avec une seule voyelle.	191	194
+088D	M. D.Formes avec deux voyelles brèves.	194	195
+088E	M. E.Formes avec 1re voyelle brève et 2e voyelle longue.	196	198
+088F	M. F.Formes avec 1re voyelle longue et 2e voyelle brève.	198	198
+088G	M. G.Formes avec deux voyelles longues.	198	198
+088H	M. H.Formes avec deux voyelles brèves.	199	200
+088I	M. I.Formes avec 2e voyelle longue.	200	200
+088J	M. J.Formes avec consonne répétée.	200	201
+088K	M. K.Formes quadrilittères.	201	202
+088L	M. L.Formes avec préformantes. [מ d-n ; ת o-v]	202	208
+088M	M. M.Formes avec afformantes.	208	212
+089	§ 89. Genre des noms : finales masculine et féminine.	212	216
+090	§ 90. Pluriel.	216	217
+091	§ 91. Duel.	217	220
+092	§ 92. État construit.	220	221
+093	§ 93. Voyelles paragogiques du nom ◌ָה, ◌ִי, וֹ, וּ.	222	228
+094	§ 94. Le nom avec suffixes.	228	233
+095	§ 95. Flexion du nom.	233	234
+096	§ 96. Flexions des noms masculins.	234	234
+096A	M. A.Flexions des noms segolés.	234	242
+096B	M. B.Flexions des noms avec deux voyelles brèves primitives.	242	245
+096C	M. C.Flexions des noms avec 1re voyelle stable et 2e voyelle primitive brève.	245	248
+096D	M. D.Flexions des noms avec 1re voyelle primitive brève et 2e voyelle longue.	248	249
+096E	M. E.Flexions des noms à deux consonnes avec voyelle primitive brève.	249	249
+097	§ 97. Flexions des noms féminins.	250	250
+097A	M. A.Flexions avec une seule voyelle primitive.	250	251
+097B	M. B.Flexions avec deux voyelles brèves primitives.	251	253
+097C	M. C.Flexions des noms avec 1re voyelle stable et 2e voyelle primitive brève.	253	253
+097D	M. D.Flexions des noms avec 1re voyelle primitive brève et 2e voyelle longue.	254	254
+097E	M. E.Flexions des noms à deux consonnes avec voyelle primitive brève.	254	255
+097F	M. F.Flexions des finales segolées.	255	257
+097G	M. G.Flexions des noms en ◌ִית, וּת, ◌ָת.	257	257
+098	§ 98. Noms irréguliers.	258	260
+099	§ 99. Noms défectifs.	260	261
+100	§ 100. Noms de nombre : Nombres cardinaux.	261	266
+101	§ 101. Nombres ordinaux.	267	267
+102	§ 102. Adverbe.	267	273
+103	§ 103. Préposition.	273	283
+104	§ 104. Conjonction.	283	285
+105	§ 105. Interjection.	285	288
+111	§ 111. Généralités.	289	294
+112	§ 112. Forme qatal (parfait).	294	300
+113	§ 113. Forme yiqtol (futur).	301	307
+114	§ 114. Modes volitifs directs (cohortatif, jussif, impératif).	307	312
+115	§ 115. Le waw avec les formes verbales finies.	312	314
+116	§ 116. Modes volitifs indirects (cohortatif, jussif, impératif).	314	319
+117	§ 117. Les temps invertis.	319	320
+118	§ 118. Forme wayyiqtol (futur inverti).	321	326
+119	§ 119. Forme weqataltí (parfait inverti).	327	336
+120	§ 120. Résumé pratique sur le waw avec les formes verbales finies.	336	337
+121	§ 121. Participe.	338	345
+122	§ 122. Revue des formes verbales temporelles.	346	347
+123	§ 123. Infinitif absolu.	347	358
+124	§ 124. Infinitif construit.	358	365
+125	§ 125. Accusatif direct. [e אֵת ; k ל ; m בּ ; n acc. de mouvement ; p objet effectué ; q objet interne ; s קוֺל ; t fois ; u double accusatif]	365	377
+126	§ 126. Accusatif indirect. [a état ; g limitation ; h lieu ; i temps ; j mesure]	377	382
+127	§ 127. Accusatif attributif.	382	383
+128	§ 128. Accusatif avec verbe passif.	383	385
+129	§ 129. Génitif et état construit. [d espèces de gén. ; j locutions génitivales ; l extension de la construction gén. et de l’état construit]	385	393
+130	§ 130. Génitif remplacé par ל. [e אֲשֶׁר ל ; f אֲשֶׁר בּ ; g ל se rapportant au verbe]	394	396
+131	§ 131. Apposition.	396	400
+132	§ 132. Les prépositions en général. [a prép. avec son nom comme attribut ; c prép. avec verbe passif ; g répétition de la préposition]	400	402
+133	§ 133. Les prépositions en particulier. [b אֶל ; c בּ ; d ל ; e מִן ; f עַל ; g כּ ; i préposition sous-entendue ; j prépositions composées]	402	409
+134	§ 134. Genre des noms.	409	412
+135	§ 135. La pluralité exprimée par le singulier collectif, d’espèce, etc.	412	415
+136	§ 136. Pluriel. [m pluriel d’un groupe génitival]	415	420
+137	§ 137. Détermination et indétermination : l’article.	420	428
+138	§ 138. Détermination dans le cas d’apposition.	428	430
+139	§ 139. Détermination dans le cas de groupe génitival. [e avec כֹּל]	430	433
+140	§ 140. Détermination dans le cas du nom avec suffixe.	433	434
+141	§ 141. Adjectif. Comparatif et superlatif.	434	438
+142	§ 142. Noms de nombre.	438	442
+143	§ 143. Pronom démonstratif.	442	446
+144	§ 144. Pronom interrogatif.	446	447
+145	§ 145. Pronom relatif.	447	449
+146	§ 146. Pronom personnel.	449	454
+147	§ 147. Suppléances pronominales.	454	455
+148	§ 148. Accord de l’adjectif (et du participe).	455	457
+149	§ 149. Accord du pronom personnel.	457	458
+150	§ 150. Accord du verbe.	458	463
+151	§ 151. Appendice I : Accord quant à la personne.	463	464
+152	§ 152. Appendice II : Expression du neutre.	464	465
+153	§ 153. Généralités.	465	466
+154	§ 154. Proposition nominale. [f ordre des mots ; i proposition avec pronom ; k avec יֵשׁ, אַ֫יִן ; m avec הָיָה]	466	472
+155	§ 155. Proposition verbale. [b sujet vague on ; k ordre des mots]	472	476
+156	§ 156. Appendice : Casus pendens devant proposition nominale ou verbale.	477	478
+157	§ 157. Proposition substantivale. [b proposition-objet]	478	481
+158	§ 158. Proposition relative.	481	486
+159	§ 159. Proposition circonstancielle.	487	488
+160	§ 160. Proposition négative.	488	495
+161	§ 161. Proposition interrogative.	495	499
+162	§ 162. Proposition exclamative.	499	500
+163	§ 163. Proposition optative.	500	502
+164	§ 164. Proposition d’affirmation.	502	503
+165	§ 165. Proposition d’imprécation et de serment.	503	505
+166	§ 166. Proposition temporelle.	506	512
+167	§ 167. Proposition conditionnelle.	512	518
+168	§ 168. Proposition finale.	518	520
+169	§ 169. Proposition consécutive.	520	521
+170	§ 170. Proposition causale et explicative.	521	524
+171	§ 171. Proposition concessive.	524	525
+172	§ 172. Proposition adversative.	525	526
+173	§ 173. Proposition exceptive.	526	527
+174	§ 174. Proposition comparative.	527	528
+175	§ 175. Proposition disjonctive.	528	529
+176	§ 176. Le waw d’apodose.	529	532
+177	§ 177. Syndèse et asyndèse.	533	536
+paradigme-01	1. Pronoms personnels	4*	5*
+paradigme-02	2. Verbe régulier : קָטַל	6*	7*
+paradigme-03	3. Verbe régulier avec suffixes	8*	9*
+paradigme-04	4. Verbe à 1re gutturale : עָמַד	10*	10*
+paradigme-05	5. Verbe à 2e gutturale : שָׁחַט, בֵּרַךְ	11*	11*
+paradigme-06	6. Verbe à 3e gutturale : שָׁלַח	12*	13*
+paradigme-07	7. Verbe פ״ן : נָגַשׁ*	14*	14*
+paradigme-08	8. Verbe פ״י (פ״ו) : יָשַׁב	14*	14*
+paradigme-09	9. Verbe פ״י (avec י primitif) : יטב*	15*	15*
+paradigme-10	10. Verbe ל״א : מָצָא	16*	17*
+paradigme-11	11. Verbe ל״ה : גָּלָה	18*	19*
+paradigme-12	12. Verbe ל״ה avec suffixes	20*	21*
+paradigme-13	13. Verbe ע״ו : קוּם	22*	23*
+paradigme-14	14. Verbe ע״י : דִּין	23*	23*
+paradigme-15	15. Verbe ע״ע : סָבַב	24*	25*
+paradigme-16	16. Paradigme synoptique des verbes	26*	27*
+paradigme-17	17. Flexion du nom : masculin	28*	29*
+paradigme-18	18. Flexion du nom : féminin	30*	30*
+paradigme-19	19. Noms irréguliers	31*	33*
+paradigme-20	20. Suffixes des noms et des particules	34*	35*
+index-1-hebreu	I. Index hébreu	36*	46*
+index-2-matieres	II. Index des matières	47*	52*
+index-3-francais	III. Index de quelques mots français	53*	53*
+index-4-textes	IV. Index des textes	54*	79*

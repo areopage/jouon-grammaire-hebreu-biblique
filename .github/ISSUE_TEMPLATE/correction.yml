@@ -1,0 +1,18 @@
+name: Signaler une erreur / Report an error
+description: Un mot mal lu, une note, une référence… / A misread word, a note, a reference…
+title: "[§ 111 c] "
+body:
+  - type: input
+    id: endroit
+    attributes:
+      label: Paragraphe et page / Paragraph and page
+      placeholder: § 111 c, p. 291
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Texte affiché et correction / Text shown and correction
+      description: Joignez si possible une image de la page imprimée. / If possible, attach a picture of the printed page.
+    validations:
+      required: true
